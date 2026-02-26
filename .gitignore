@@ -1,0 +1,16 @@
+# IntelliJ IDEA
+.idea/
+.run
+**/.run/
+**/data/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Maven
+target/
+
+# OS
+.DS_Store
+Thumbs.db
